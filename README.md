@@ -1,2 +1,3 @@
-# auto-game-engine-ep1q
+# Auto Game Engine Ep1Q
+
 A repository to test GitHub automation for issue management.
